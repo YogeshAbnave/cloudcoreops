@@ -1,0 +1,10 @@
+<svg width="500" height="500" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+    <rect width="100%" height="100%" fill="#0B1020" />
+    <g transform="translate(150, 150) scale(2)">
+        <!-- Megaphone / News Icon Style -->
+         <path d="M10 30 L40 30 L60 10 H80 V50 H60 L40 70 L10 70 Z" stroke="#22D3EE" stroke-width="3" fill="none" />
+         <path d="M80 20 V40" stroke="#22D3EE" stroke-width="3" />
+         <path d="M85 10 V50" stroke="#22D3EE" stroke-width="3" opacity="0.5" />
+    </g>
+    <text x="250" y="400" text-anchor="middle" font-family="Arial" font-size="40" fill="#22D3EE" font-weight="bold">NEWS</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="story-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stop-color="#0B1020" />
+            <stop offset="100%" stop-color="#0F172A" />
+        </linearGradient>
+        <pattern id="neural-grid-story" x="0" y="0" width="120" height="208" patternUnits="userSpaceOnUse">
+             <g fill="none" stroke="#22D3EE" stroke-width="2" opacity="0.1">
+                <path d="M60 0 V40" />
+                <path d="M60 40 L110 70 V130 L60 160 L10 130 V70 L60 40 Z" />
+                <path d="M60 160 V208" />
+            </g>
+        </pattern>
+        <filter id="glow-text" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="4" result="blur" />
+            <feComposite in="SourceGraphic" in2="blur" operator="over" />
+        </filter>
+    </defs>
+
+    <!-- Background -->
+    <rect width="100%" height="100%" fill="url(#story-grad)" />
+    <rect width="100%" height="100%" fill="url(#neural-grid-story)" />
+
+    <!-- Content Vertical Layout -->
+    <g transform="translate(540, 600)">
+        
+        <!-- Large Central Logo -->
+        <g transform="scale(3)">
+             <path d="M50 5 L88.97 27.5 V72.5 L50 95 L11.03 72.5 V27.5 Z" stroke="#22D3EE" stroke-width="3" fill="none" />
+             <path d="M32 45 C32 38 38 34 44 34 H56 C62 34 68 38 68 45 C68 47.5 67 50 65 52 C65 52 68 53 70 56 C72 59 71 63 68 65 H32 C29 63 28 59 30 56 C32 53 35 52 35 52 C33 50 32 47.5 32 45 Z" stroke="#22D3EE" stroke-width="2.5" fill="none" />
+             <path d="M50 65 V95" stroke="#22D3EE" stroke-width="2.5" />
+             <circle cx="50" cy="80" r="2.5" fill="#22D3EE" />
+             <circle cx="50" cy="58" r="2" fill="#22D3EE" />
+        </g>
+
+        <!-- Headline -->
+        <text x="0" y="350" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="72" fill="white">
+            Future of AI
+        </text>
+        <text x="0" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="72" fill="#22D3EE" filter="url(#glow-text)">
+             Is Here.
+        </text>
+
+        <!-- Call to Action Button Visual -->
+        <g transform="translate(-200, 650)">
+            <rect width="400" height="100" rx="50" stroke="#22D3EE" stroke-width="3" fill="rgba(34,211,238,0.1)" />
+            <text x="200" y="65" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="36" fill="white">
+                LEARN MORE
+            </text>
+        </g>
+
+        <!-- Bottom Brand -->
+        <text x="0" y="1100" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" letter-spacing="4" fill="#64748B">
+            WWW.CLOUDCOREOPS.COM
+        </text>
+    </g>
+</svg>
